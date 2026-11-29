@@ -1,5 +1,109 @@
 [
  {
+  "date": "2026-11-29",
+  "count": 14,
+  "added": [
+   {
+    "name": "Speakeasy control plane",
+    "url": "https://github.com/speakeasy-api/gram",
+    "category": "observability",
+    "description": "MCP gateway and agent observability platform with tool-call audit logs, identity-enriched telemetry, and OpenTelemetry ingestion and export.",
+    "stars": 281
+   },
+   {
+    "name": "kibbr",
+    "url": "https://github.com/pratyaydeep/kibbr",
+    "category": "observability",
+    "description": "Log store for structured JSON logs that compresses them, often below zstd -19, and keeps them queryable from a CLI or web console. Single static Rust binary.",
+    "stars": 21
+   },
+   {
+    "name": "OpenFault",
+    "url": "https://github.com/OpenFault/openfault",
+    "category": "observability",
+    "description": "Self-hosted, Sentry-compatible error tracker. One container, SQLite, MCP-first.",
+    "stars": 11
+   },
+   {
+    "name": "GenClass Runtime",
+    "url": "https://github.com/genclass-dev/GenClass",
+    "category": "observability",
+    "description": "Open-source browser library that reports race conditions in web apps while they happen (stale responses landing over newer data, duplicate submits, failure storms), each with its evidence, using a small on-device model; report-only by default. Anonymous diagnostics are on by default on public hosts, off on localhost, and turned off with telemetry: false.",
+    "stars": 11
+   },
+   {
+    "name": "PulsusDB",
+    "url": "https://github.com/digitalis-io/pulsusdb",
+    "category": "observability",
+    "description": "Open-source observability backend for metrics, logs and traces, using ClickHouse with OpenTelemetry ingestion and PromQL, LogQL and TraceQL query APIs.",
+    "stars": 4
+   },
+   {
+    "name": "Whilo Trace",
+    "url": "https://github.com/Whilo-Labs/whilo-trace",
+    "category": "observability",
+    "description": "Desktop app and CLI that watch the network path to several hosts at once: per-hop packet loss and latency over time, local SQLite history and a report for the ISP. Rust, MIT or Apache-2.0.",
+    "stars": 3
+   },
+   {
+    "name": "SiteWatcher",
+    "url": "https://github.com/NikKurkov/sitewatcher",
+    "category": "observability",
+    "description": "Self-hosted website uptime and response-time monitoring with TLS certificate expiry, domain registration expiry, and public status pages.",
+    "stars": 3
+   },
+   {
+    "name": "certfan",
+    "url": "https://github.com/Blackman99/certfan",
+    "category": "observability",
+    "description": "Checks that every A/AAAA address (or listed backend) behind a TLS hostname serves the same valid, unexpired certificate; exit codes, JSON and Prometheus textfile output.",
+    "stars": 2
+   },
+   {
+    "name": "gha-deadman",
+    "url": "https://github.com/GeiserX/gha-deadman",
+    "category": "observability",
+    "description": "Dead-man's switch that runs on GitHub Actions, free on a public repository. Probes a URL on a schedule from outside your network and sends Telegram alerts when it goes down, reminders while it stays down, and one on recovery.",
+    "stars": 2
+   },
+   {
+    "name": "Some Systems Operational",
+    "url": "https://github.com/thumsl/somesystemsoperational",
+    "category": "observability",
+    "description": "Open source, self-hostable aggregator of the official status pages of 250+ cloud and SaaS providers, with 90-day incident history and a keyless JSON API.",
+    "stars": 1
+   },
+   {
+    "name": "MCPOp",
+    "url": "https://github.com/jangtrinh/mcpop",
+    "category": "observability",
+    "description": "Stdio proxy for MCP servers that records JSON-RPC traffic to local SQLite and flags repeated failed tool calls, arguments that break the tool schema, and slow calls, with a localhost dashboard and replay of recorded calls. Single Go binary, source-available (PolyForm Shield 1.0.0).",
+    "stars": 1
+   },
+   {
+    "name": "kausa",
+    "url": "https://github.com/fedeam/kausa",
+    "category": "observability",
+    "description": "Kubernetes controller that groups the Warning events and failing Pods of a workload into one incident and writes an LLM-generated explanation as an Event on the workload. Read-only, redacts what it sends and works with local models. Pre-alpha.",
+    "stars": 0
+   },
+   {
+    "name": "LogReducer",
+    "url": "https://github.com/hyperi-io/logreducer",
+    "category": "observability",
+    "description": "Reduces gigabytes of logs to a small sample. The sample keeps every log pattern and every error. CLI or Python library.",
+    "stars": 0
+   },
+   {
+    "name": "slo-burn-rate-alerts",
+    "url": "https://github.com/oreondev/helm-charts",
+    "category": "observability",
+    "description": "Helm chart that turns a list of SLOs into multi-window burn-rate alerts and recording rules for the Prometheus Operator.",
+    "stars": 0
+   }
+  ]
+ },
+ {
   "date": "2026-11-28",
   "count": 5,
   "added": [
