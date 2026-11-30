@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-11-30",
+  "count": 1,
+  "added": [
+   {
+    "name": "Tangsible",
+    "url": "https://github.com/claude42/tangsible",
+    "category": "ansible",
+    "description": "An interactive workbench for Ansible to run and debug playbooks, inspect variables and their origins, render Jinja2 templates, manage vaulted variables, build execution environments - and more.",
+    "stars": 23
+   }
+  ]
+ },
+ {
   "date": "2026-11-29",
   "count": 14,
   "added": [
