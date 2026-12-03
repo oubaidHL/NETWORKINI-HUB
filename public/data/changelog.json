@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-03",
+  "count": 1,
+  "added": [
+   {
+    "name": "clickhouse-operator",
+    "url": "https://github.com/ClickHouse/clickhouse-operator",
+    "category": "cloud",
+    "description": "The official Kubernetes operator for ClickHouse that deploys and manages ClickHouse and ClickHouse Keeper clusters.",
+    "stars": 325
+   }
+  ]
+ },
+ {
   "date": "2026-11-30",
   "count": 1,
   "added": [
