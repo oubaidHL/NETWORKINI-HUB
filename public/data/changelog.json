@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-05",
+  "count": 1,
+  "added": [
+   {
+    "name": "EnvMap",
+    "url": "https://github.com/ammar-hassoun/envmap",
+    "category": "ansible",
+    "description": "Self-hosted DevOps control plane that keeps versioned playbooks and host groups, runs ansible-playbook in check mode or for real on a schedule or by hand, and keeps every run's command and full output.",
+    "stars": 4
+   }
+  ]
+ },
+ {
   "date": "2026-12-03",
   "count": 1,
   "added": [
