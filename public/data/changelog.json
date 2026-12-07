@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-07",
+  "count": 2,
+  "added": [
+   {
+    "name": "snowopslabs",
+    "url": "https://github.com/snowops-oss/snowopslabs",
+    "category": "cloud",
+    "description": "Kubernetes platform-engineering simulator that builds a production-shaped cluster locally, injects reversible faults and grades the fix against the live cluster.",
+    "stars": 176
+   },
+   {
+    "name": "Ansible Galaxy Collections MCP",
+    "url": "https://github.com/theluckystrike/ansible-galaxy-collections-mcp",
+    "category": "ansible",
+    "description": "Zero-key MCP server for querying Red Hat Ansible Galaxy collections, namespaces, and release versions.",
+    "stars": 0
+   }
+  ]
+ },
+ {
   "date": "2026-12-05",
   "count": 1,
   "added": [
