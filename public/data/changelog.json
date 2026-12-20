@@ -1,5 +1,74 @@
 [
  {
+  "date": "2026-12-20",
+  "count": 9,
+  "added": [
+   {
+    "name": "AiEnsured agentest",
+    "url": "https://github.com/srpadmanabhuni/agentest",
+    "category": "observability",
+    "description": "Offline, deterministic evaluation runner for OpenTelemetry GenAI agent traces, A2A AgentCards, and MCP tool lists.",
+    "stars": 95
+   },
+   {
+    "name": "Observability in a Box (OIB)",
+    "url": "https://github.com/matijazezelj/oib",
+    "category": "observability",
+    "description": "Docker Compose observability sandbox with Prometheus, Loki, Tempo, Alloy and Grafana, plus instrumented application examples.",
+    "stars": 52
+   },
+   {
+    "name": "NetCockpit",
+    "url": "https://github.com/B2ZO0/netcockpit",
+    "category": "observability",
+    "description": "Self-hosted network monitoring cockpit for IT teams, built on Prometheus, Grafana, Loki and Zabbix: live network map, servers, VMware and Proxmox, alerts and a TV wall screen.",
+    "stars": 18
+   },
+   {
+    "name": "SenHub Agent",
+    "url": "https://github.com/senhub-io/senhub-agent",
+    "category": "observability",
+    "description": "Open source OpenTelemetry agent; host metrics, logs, traces and SNMP collected once and served to OTLP, Prometheus, Zabbix, PRTG and Nagios at the same time.",
+    "stars": 4
+   },
+   {
+    "name": "realornoise",
+    "url": "https://github.com/ajaysurya1221/agent-reliability-ci",
+    "category": "observability",
+    "description": "Local CLI that compares recent Claude Code and Codex session logs with earlier days on recorded measures such as reasoning tokens per response and failed file edits, reporting REAL DROP, NO DROP or CANNOT TELL. It does not prove a quality loss or identify its cause. Apache-2.0.",
+    "stars": 3
+   },
+   {
+    "name": "LLMBrake",
+    "url": "https://github.com/llmbrake/llmbrake",
+    "category": "observability",
+    "description": "In-process TypeScript library that enforces a monthly USD budget per customer on OpenAI-compatible chat-completions calls (Anthropic via its OpenAI-compatible endpoint), downgrades to a cheaper model near the cap, and throws before the provider call at 100%.",
+    "stars": 3
+   },
+   {
+    "name": "logspend",
+    "url": "https://github.com/hamarshehmhmd/logspend",
+    "category": "observability",
+    "description": "CLI that groups a log sample into patterns, prices each at Datadog, CloudWatch, New Relic or Grafana Cloud rates, and generates OpenTelemetry Collector, Vector or Fluent Bit drop/sample rules, with a simulate step that fails CI if any warn/error line would be dropped.",
+    "stars": 0
+   },
+   {
+    "name": "anypush-alertmanager",
+    "url": "https://github.com/anypush/anypush-alertmanager",
+    "category": "observability",
+    "description": "Alertmanager webhook receiver that sends alerts to a phone with Ack and Snooze; Ack creates a silence while the alert fires. MIT bridge, delivery through the hosted anypush app.",
+    "stars": 0
+   },
+   {
+    "name": "HauntOps",
+    "url": "https://github.com/codzz/HauntOps",
+    "category": "observability",
+    "description": "Open source (MIT), self-hosted incident investigator that opens incidents from Alertmanager and Grafana alerts, maps stack traces to the commits that changed the code, runs the repository's own tests before and after the suspect commit, and ranks root-cause hypotheses with links to the evidence behind each. Messages to Jira or Slack wait for human approval.",
+    "stars": 0
+   }
+  ]
+ },
+ {
   "date": "2026-12-10",
   "count": 1,
   "added": [
