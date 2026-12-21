@@ -1,5 +1,46 @@
 [
  {
+  "date": "2026-12-21",
+  "count": 5,
+  "added": [
+   {
+    "name": "Rsnapshot",
+    "url": "https://github.com/rsnapshot/rsnapshot",
+    "category": "sysadmin",
+    "description": "Filesystem snapshot utility based on rsync. GPL-2.0 Perl",
+    "stars": 3694
+   },
+   {
+    "name": "OpenSpans",
+    "url": "https://github.com/openspans/openspans",
+    "category": "observability",
+    "description": "Open-source router for AI agent traces. Receives OpenTelemetry spans once and delivers them to Langfuse, Braintrust, Datadog, LangSmith, S3 and other destinations, with sampling, filtering and PII redaction set per destination.",
+    "stars": 8
+   },
+   {
+    "name": "Uncoil",
+    "url": "https://github.com/Uncoil-dev/Uncoil",
+    "category": "observability",
+    "description": "Tracing for AI agents: each run is one timeline of model calls, tool calls, retries, tokens and cost, with the first failed step marked. TypeScript and Python SDKs (MIT) and OTLP/HTTP ingest.",
+    "stars": 6
+   },
+   {
+    "name": "LogCompress",
+    "url": "https://github.com/TimurRakhmatullin86/logcompress",
+    "category": "observability",
+    "description": "Selects relevant log lines and correlated context for investigation from large log volumes. Reduces 100k+ lines to the ones that matter for a given query or incident.",
+    "stars": 1
+   },
+   {
+    "name": "SiteWatch Action",
+    "url": "https://github.com/linhchicot/sitewatch-action",
+    "category": "observability",
+    "description": "Zero-dependency GitHub Action that fails CI or a scheduled workflow when a public page returns the wrong status, loses expected text, changes content hash, or its TLS certificate nears expiry. MIT licensed.",
+    "stars": 0
+   }
+  ]
+ },
+ {
   "date": "2026-12-20",
   "count": 9,
   "added": [
