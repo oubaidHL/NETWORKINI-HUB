@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-23",
+  "count": 1,
+  "added": [
+   {
+    "name": "filament",
+    "url": "https://github.com/galaxy-io/filament",
+    "category": "cloud",
+    "description": "Open-source data replication engine written in Go that deploys on Kubernetes with Helm and moves data between databases, APIs, queues and warehouses using full, incremental or CDC replication.",
+    "stars": 384
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "count": 3,
   "added": [
