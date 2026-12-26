@@ -1,5 +1,221 @@
 [
  {
+  "date": "2026-12-26",
+  "count": 1031,
+  "added": [
+   {
+    "name": "Awesome Selfhosted",
+    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+    "category": "docker",
+    "description": "list of Free Software network services and web applications which can be hosted locally by running in a classical way (setup local web server and run applications from there) or in a Docker container.",
+    "stars": 349920
+   },
+   {
+    "name": "dive",
+    "url": "https://github.com/wagoodman/dive",
+    "category": "docker",
+    "description": "A tool for exploring each layer in a docker image.",
+    "stars": 54837
+   },
+   {
+    "name": "lazydocker",
+    "url": "https://github.com/jesseduffield/lazydocker",
+    "category": "docker",
+    "description": "The lazier way to manage everything docker. A simple terminal UI for both docker and docker-compose, written in Go with the gocui library.",
+    "stars": 53666
+   },
+   {
+    "name": "Awesome Compose",
+    "url": "https://github.com/docker/awesome-compose",
+    "category": "docker",
+    "description": "Docker Compose samples.",
+    "stars": 46912
+   },
+   {
+    "name": "Metasploit Framework",
+    "url": "https://github.com/rapid7/metasploit-framework",
+    "category": "security",
+    "description": "A tool for developing and executing exploit code against a remote target machine. Other important sub-projects include the Opcode Database, shellcode archive and related research.",
+    "stars": 39893
+   },
+   {
+    "name": "Awesome Sysadmin",
+    "url": "https://github.com/awesome-foss/awesome-sysadmin",
+    "category": "docker",
+    "description": "A curated list of amazingly awesome open-source sysadmin resources.",
+    "stars": 36026
+   },
+   {
+    "name": "Nginx Proxy Manager",
+    "url": "https://github.com/NginxProxyManager/nginx-proxy-manager",
+    "category": "docker",
+    "description": "A beautiful web interface for proxying web based services with SSL.",
+    "stars": 35107
+   },
+   {
+    "name": "podman",
+    "url": "https://github.com/podman-container-tools/podman",
+    "category": "docker",
+    "description": "Libpod is a library used to create container pods. Home of Podman.",
+    "stars": 33610
+   },
+   {
+    "name": "Dokku",
+    "url": "https://github.com/dokku/dokku",
+    "category": "docker",
+    "description": "Docker powered mini-Heroku that helps you build and manage the lifecycle of applications.",
+    "stars": 32285
+   },
+   {
+    "name": "colima",
+    "url": "https://github.com/abiosoft/colima",
+    "category": "docker",
+    "description": "Container runtimes on macOS (and Linux) with minimal setup.",
+    "stars": 32159
+   },
+   {
+    "name": "dockge",
+    "url": "https://github.com/louislam/dockge",
+    "category": "docker",
+    "description": "Easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager.",
+    "stars": 25051
+   },
+   {
+    "name": "DockerSlim",
+    "url": "https://github.com/slimtoolkit/slim",
+    "category": "docker",
+    "description": "shrinks fat Docker images creating the smallest possible images.",
+    "stars": 23559
+   },
+   {
+    "name": "distroless",
+    "url": "https://github.com/GoogleContainerTools/distroless",
+    "category": "docker",
+    "description": "Language focused docker images, minus the operating system.",
+    "stars": 23380
+   },
+   {
+    "name": "wsargent",
+    "url": "https://github.com/wsargent/docker-cheat-sheet",
+    "category": "docker",
+    "description": "(Most popular)",
+    "stars": 22550
+   },
+   {
+    "name": "RustScan",
+    "url": "https://github.com/bee-san/RustScan",
+    "category": "security",
+    "description": "Faster Nmap scanning with Rust. Take a 17 minute Nmap scan down to 19 seconds.",
+    "stars": 21021
+   },
+   {
+    "name": "wazuh",
+    "url": "https://github.com/wazuh/wazuh",
+    "category": "security",
+    "description": "Wazuh is a free and open source platform used for threat prevention, detection, and response. It is capable of monitoring file system  changes, system calls and inventory changes.",
+    "stars": 18438
+   },
+   {
+    "name": "coder",
+    "url": "https://github.com/coder/coder",
+    "category": "docker",
+    "description": "Remote development machines powered by Terraform or Docker.",
+    "stars": 17729
+   },
+   {
+    "name": "ToolsOfTheTrade",
+    "url": "https://github.com/cjbarber/ToolsOfTheTrade",
+    "category": "docker",
+    "description": "a list of SaaS and On premise applications",
+    "stars": 17268
+   },
+   {
+    "name": "Nomad",
+    "url": "https://github.com/hashicorp/nomad",
+    "category": "docker",
+    "description": "Easily deploy applications at any scale. A Distributed, Highly Available, Datacenter-Aware Scheduler.",
+    "stars": 17188
+   },
+   {
+    "name": "CrowdSec",
+    "url": "https://github.com/crowdsecurity/crowdsec",
+    "category": "security",
+    "description": "CrowdSec is a free, modern & collaborative behavior detection engine, coupled with a global IP reputation network. It stacks on Fail2Ban's philosophy but is IPV6 compatible and 60x faster (Go vs Python), uses Grok patterns to parse logs and YAML scenario to identify behaviors. CrowdSec is engineered for modern Cloud / Containers / VM based infrastructures (by decoupling detection and remediation). Once detected, you can remedy threats with various bouncers (firewall block, nginx http 403, Captchas, etc.) while the aggressive IPs can be sent to CrowdSec for curation before being shared among all users to further strengthen the community",
+    "stars": 16332
+   },
+   {
+    "name": "Awesome Kubernetes",
+    "url": "https://github.com/ramitsurana/awesome-kubernetes",
+    "category": "docker",
+    "description": "A curated list for awesome kubernetes sources :ship::tada:",
+    "stars": 16155
+   },
+   {
+    "name": "Amass",
+    "url": "https://github.com/owasp-amass/amass",
+    "category": "security",
+    "description": "Amass performs DNS subdomain enumeration by scraping the largest number of disparate data sources, recursive brute forcing, crawling of web archives, permuting and altering names, reverse DNS sweeping and other techniques.",
+    "stars": 15683
+   },
+   {
+    "name": "caprover",
+    "url": "https://github.com/caprover/caprover",
+    "category": "docker",
+    "description": "[Previously known as CaptainDuckDuck] Automated Scalable Webserver Package (automated Docker+nginx) - Heroku on Steroids.",
+    "stars": 15224
+   },
+   {
+    "name": "opensnitch",
+    "url": "https://github.com/evilsocket/opensnitch",
+    "category": "security",
+    "description": "OpenSnitch is a GNU/Linux port of the Little Snitch application firewall",
+    "stars": 14470
+   },
+   {
+    "name": "runc",
+    "url": "https://github.com/opencontainers/runc",
+    "category": "docker",
+    "description": "CLI tool for spawning and running containers according to the OCI specification.",
+    "stars": 13642
+   },
+   {
+    "name": "OWASP Mobile Security Testing Guide",
+    "url": "https://github.com/OWASP/mastg",
+    "category": "security",
+    "description": "A comprehensive manual for mobile app security testing and reverse engineering.",
+    "stars": 13427
+   },
+   {
+    "name": "Komodo",
+    "url": "https://github.com/moghtech/komodo",
+    "category": "docker",
+    "description": "A tool to build and deploy software on many servers.",
+    "stars": 13325
+   },
+   {
+    "name": "Infracost",
+    "url": "https://github.com/infracost/infracost",
+    "category": "terraform",
+    "description": "Cloud cost estimates for Terraform in your CLI and pull requests.",
+    "stars": 12659
+   },
+   {
+    "name": "Hadolint",
+    "url": "https://github.com/hadolint/hadolint",
+    "category": "docker",
+    "description": "A Dockerfile linter that checks for best practices, common mistakes, and is also able to lint any bash written in RUN instructions;.",
+    "stars": 12606
+   },
+   {
+    "name": "earthly",
+    "url": "https://github.com/earthly/earthly",
+    "category": "docker",
+    "description": "Containerized build automation with Dockerfile-meets-Makefile syntax.",
+    "stars": 12055
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "count": 1,
   "added": [
