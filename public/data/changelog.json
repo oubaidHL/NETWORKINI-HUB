@@ -1,5 +1,221 @@
 [
  {
+  "date": "2026-12-28",
+  "count": 302,
+  "added": [
+   {
+    "name": "dive",
+    "url": "https://github.com/wagoodman/dive",
+    "category": "docker",
+    "description": "A tool for exploring each layer in a docker image.",
+    "stars": 54843
+   },
+   {
+    "name": "lazydocker",
+    "url": "https://github.com/jesseduffield/lazydocker",
+    "category": "docker",
+    "description": "The lazier way to manage everything docker. A simple terminal UI for both docker and docker-compose, written in Go with the gocui library.",
+    "stars": 53675
+   },
+   {
+    "name": "Awesome Compose",
+    "url": "https://github.com/docker/awesome-compose",
+    "category": "docker",
+    "description": "Docker Compose samples.",
+    "stars": 46922
+   },
+   {
+    "name": "Nginx Proxy Manager",
+    "url": "https://github.com/NginxProxyManager/nginx-proxy-manager",
+    "category": "docker",
+    "description": "A beautiful web interface for proxying web based services with SSL.",
+    "stars": 35116
+   },
+   {
+    "name": "podman",
+    "url": "https://github.com/podman-container-tools/podman",
+    "category": "docker",
+    "description": "Libpod is a library used to create container pods. Home of Podman.",
+    "stars": 33636
+   },
+   {
+    "name": "Dokku",
+    "url": "https://github.com/dokku/dokku",
+    "category": "docker",
+    "description": "Docker powered mini-Heroku that helps you build and manage the lifecycle of applications.",
+    "stars": 32290
+   },
+   {
+    "name": "colima",
+    "url": "https://github.com/abiosoft/colima",
+    "category": "docker",
+    "description": "Container runtimes on macOS (and Linux) with minimal setup.",
+    "stars": 32173
+   },
+   {
+    "name": "dockge",
+    "url": "https://github.com/louislam/dockge",
+    "category": "docker",
+    "description": "Easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager.",
+    "stars": 25060
+   },
+   {
+    "name": "DockerSlim",
+    "url": "https://github.com/slimtoolkit/slim",
+    "category": "docker",
+    "description": "shrinks fat Docker images creating the smallest possible images.",
+    "stars": 23562
+   },
+   {
+    "name": "distroless",
+    "url": "https://github.com/GoogleContainerTools/distroless",
+    "category": "docker",
+    "description": "Language focused docker images, minus the operating system.",
+    "stars": 23382
+   },
+   {
+    "name": "wsargent",
+    "url": "https://github.com/wsargent/docker-cheat-sheet",
+    "category": "docker",
+    "description": "(Most popular)",
+    "stars": 22549
+   },
+   {
+    "name": "coder",
+    "url": "https://github.com/coder/coder",
+    "category": "docker",
+    "description": "Remote development machines powered by Terraform or Docker.",
+    "stars": 17730
+   },
+   {
+    "name": "ToolsOfTheTrade",
+    "url": "https://github.com/cjbarber/ToolsOfTheTrade",
+    "category": "docker",
+    "description": "a list of SaaS and On premise applications",
+    "stars": 17272
+   },
+   {
+    "name": "Nomad",
+    "url": "https://github.com/hashicorp/nomad",
+    "category": "docker",
+    "description": "Easily deploy applications at any scale. A Distributed, Highly Available, Datacenter-Aware Scheduler.",
+    "stars": 17192
+   },
+   {
+    "name": "Awesome Kubernetes",
+    "url": "https://github.com/ramitsurana/awesome-kubernetes",
+    "category": "docker",
+    "description": "A curated list for awesome kubernetes sources :ship::tada:",
+    "stars": 16152
+   },
+   {
+    "name": "caprover",
+    "url": "https://github.com/caprover/caprover",
+    "category": "docker",
+    "description": "[Previously known as CaptainDuckDuck] Automated Scalable Webserver Package (automated Docker+nginx) - Heroku on Steroids.",
+    "stars": 15225
+   },
+   {
+    "name": "runc",
+    "url": "https://github.com/opencontainers/runc",
+    "category": "docker",
+    "description": "CLI tool for spawning and running containers according to the OCI specification.",
+    "stars": 13644
+   },
+   {
+    "name": "Komodo",
+    "url": "https://github.com/moghtech/komodo",
+    "category": "docker",
+    "description": "A tool to build and deploy software on many servers.",
+    "stars": 13343
+   },
+   {
+    "name": "Gatus",
+    "url": "https://github.com/TwiN/gatus",
+    "category": "observability",
+    "description": "Self-hosted health dashboard with HTTP, TCP, ICMP, and DNS checks defined as code and multi-channel alerting.",
+    "stars": 13237
+   },
+   {
+    "name": "Kubernetes Scalability thresholds",
+    "url": "https://github.com/kubernetes/community",
+    "category": "kubernetes",
+    "description": "Kubernetes Community Documentation",
+    "stars": 13092
+   },
+   {
+    "name": "Hadolint",
+    "url": "https://github.com/hadolint/hadolint",
+    "category": "docker",
+    "description": "A Dockerfile linter that checks for best practices, common mistakes, and is also able to lint any bash written in RUN instructions;.",
+    "stars": 12610
+   },
+   {
+    "name": "kubescape",
+    "url": "https://github.com/kubescape/kubescape",
+    "category": "kubernetes",
+    "description": "k8s risk analysis, security compliance, and misconfiguration scanning.",
+    "stars": 12087
+   },
+   {
+    "name": "earthly",
+    "url": "https://github.com/earthly/earthly",
+    "category": "docker",
+    "description": "Containerized build automation with Dockerfile-meets-Makefile syntax.",
+    "stars": 12057
+   },
+   {
+    "name": "Arcane",
+    "url": "https://github.com/getarcaneapp/arcane",
+    "category": "docker",
+    "description": "An easy and modern Docker management platform, built with everybody in mind.",
+    "stars": 11317
+   },
+   {
+    "name": "BuildKit",
+    "url": "https://github.com/moby/buildkit",
+    "category": "docker",
+    "description": "Concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit.",
+    "stars": 10505
+   },
+   {
+    "name": "Cloud Native Landscape",
+    "url": "https://github.com/cncf/landscape",
+    "category": "docker",
+    "description": "🌄 The Cloud Native Interactive Landscape filters and sorts hundreds of projects and products, and shows details including GitHub stars, funding, first and last commits, contributor counts and headquarters location.",
+    "stars": 10058
+   },
+   {
+    "name": "buildah",
+    "url": "https://github.com/podman-container-tools/buildah",
+    "category": "docker",
+    "description": "A tool that facilitates building OCI images.",
+    "stars": 9238
+   },
+   {
+    "name": "external-dns",
+    "url": "https://github.com/kubernetes-sigs/external-dns",
+    "category": "kubernetes",
+    "description": "to manage your DNS entries automatically",
+    "stars": 9194
+   },
+   {
+    "name": "youki",
+    "url": "https://github.com/youki-dev/youki",
+    "category": "docker",
+    "description": "Container runtime written in Rust, implementing the OCI runtime specification.",
+    "stars": 7780
+   },
+   {
+    "name": "Let's Encrypt Nginx-proxy Companion",
+    "url": "https://github.com/nginx-proxy/acme-companion",
+    "category": "docker",
+    "description": "A lightweight companion container for the nginx-proxy. It allow the creation/renewal of Let's Encrypt certificates automatically.",
+    "stars": 7733
+   }
+  ]
+ },
+ {
   "date": "2026-12-26",
   "count": 1031,
   "added": [
