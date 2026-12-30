@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-12-30",
+  "count": 4,
+  "added": [
+   {
+    "name": "AISIX",
+    "url": "https://github.com/api7/aisix",
+    "category": "observability",
+    "description": "Self-hosted AI gateway that exports model request traces over OTLP and exposes Prometheus metrics.",
+    "stars": 258
+   },
+   {
+    "name": "Mothlight",
+    "url": "https://github.com/k1yr5/mothlight",
+    "category": "observability",
+    "description": "Single-file, zero-dependency, read-only Node.js dashboard for live logs, listening ports, processes, system metrics, and SQLite databases.",
+    "stars": 14
+   },
+   {
+    "name": "GPUFleet",
+    "url": "https://github.com/stlin256/GPU-Fleet",
+    "category": "observability",
+    "description": "Self-hosted dashboard for multiple NVIDIA GPU hosts on Windows and Linux, with read-only agents, utilization, temperature, power and process metrics, offline buffering, and historical rollups. AGPL-3.0.",
+    "stars": 6
+   },
+   {
+    "name": "datapuppy",
+    "url": "https://github.com/mdijkstra-oss/datapuppy",
+    "category": "observability",
+    "description": "Datadog-style log explorer that runs in the terminal. Reads JSON logs from files, folders or pipes and searches them live, with filter autocomplete, a zoomable chart of lines and errors, and a query mode for scripts.",
+    "stars": 2
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "count": 302,
   "added": [
