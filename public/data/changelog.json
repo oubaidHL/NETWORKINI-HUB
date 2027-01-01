@@ -1,5 +1,74 @@
 [
  {
+  "date": "2027-01-01",
+  "count": 9,
+  "added": [
+   {
+    "name": "LangWatch",
+    "url": "https://github.com/langwatch/langwatch",
+    "category": "observability",
+    "description": "Open-source platform to trace, evaluate and test LLM apps and AI agents. Accepts traces from any OpenTelemetry library over OTLP/HTTP and can be self-hosted.",
+    "stars": 5118
+   },
+   {
+    "name": "GoModel",
+    "url": "https://github.com/ENTERPILOT/GoModel",
+    "category": "observability",
+    "description": "Self-hosted AI gateway in Go that exports OpenTelemetry traces and keeps per-request logs with token usage and cost.",
+    "stars": 1511
+   },
+   {
+    "name": "Caliper APM",
+    "url": "https://github.com/caliper-apm/caliper",
+    "category": "observability",
+    "description": "Self-hosted mobile monitoring for comparing crash rates and slow frames across Android and iOS releases.",
+    "stars": 257
+   },
+   {
+    "name": "Kaeso",
+    "url": "https://github.com/logicplanes/kaeso",
+    "category": "observability",
+    "description": "MIT Rust self-hosted AI gateway with hard or soft budgets and request logs that record cost and timing.",
+    "stars": 117
+   },
+   {
+    "name": "Reduce AI Costs",
+    "url": "https://github.com/cheaper-inference/reduce-ai-costs",
+    "category": "observability",
+    "description": "Records OpenAI and Anthropic token usage locally, separating cache reads and writes from uncached input for cost comparisons with Cheaper Inference.",
+    "stars": 104
+   },
+   {
+    "name": "Spend Brake",
+    "url": "https://github.com/KIvanow/spend-brake",
+    "category": "observability",
+    "description": "Egress proxy that prices paid API calls before they leave and enforces hard dollar caps per org, key, agent, session and SKU, with Prometheus metrics and OpenTelemetry spans. Self-hostable with Docker Compose, Apache-2.0 core.",
+    "stars": 5
+   },
+   {
+    "name": "otel-as-code",
+    "url": "https://github.com/radra23/otel-as-code-plugin",
+    "category": "observability",
+    "description": "Claude Code plugin and Codex skills that generate OpenTelemetry SDK bootstrap, Collector configuration and Terraform for observability backends from a repository scan, with semantic-convention linting.",
+    "stars": 3
+   },
+   {
+    "name": "Ruptura",
+    "url": "https://github.com/benfradjselim/ruptura",
+    "category": "observability",
+    "description": "Open-source Kubernetes and OpenShift operator that predicts workload failures from Prometheus metrics, with a time-left window, evidence and blast radius, and routes them to Alertmanager.",
+    "stars": 3
+   },
+   {
+    "name": "agent-chain-doctor",
+    "url": "https://github.com/elfovo/agent-chain-doctor",
+    "category": "observability",
+    "description": "Read-only utility for investigating missed or stalled scheduled AI-agent jobs from scheduler state and local logs, with a missed-run alarm.",
+    "stars": 0
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "count": 4,
   "added": [
